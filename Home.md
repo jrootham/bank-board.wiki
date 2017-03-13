@@ -2,5 +2,5 @@
 
 Index
 
-[[Philosophy/Architecture|Architecture]]
+[[Random Thoughts|Random]]
 
