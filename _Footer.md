@@ -1,1 +1,1 @@
-[[Index|Index]]
+[[Index|Home]]
